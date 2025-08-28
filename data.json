@@ -1,0 +1,40 @@
+{
+  "2025": {
+    "1": {
+      "transactions": [
+        { "title": "Groceries", "amount": 2000, "category": "Food", "date": "2025-01-05" },
+        { "title": "Bus Pass", "amount": 500, "category": "Travel", "date": "2025-01-12" },
+        { "title": "Shoes", "amount": 2500, "category": "Shopping", "date": "2025-01-18" }
+      ]
+    },
+    "2": {
+      "transactions": [
+        { "title": "Dining Out", "amount": 1500, "category": "Food", "date": "2025-02-03" },
+        { "title": "Cab Ride", "amount": 1200, "category": "Travel", "date": "2025-02-09" },
+        { "title": "Jacket", "amount": 3800, "category": "Shopping", "date": "2025-02-14" }
+      ]
+    },
+    "3": {
+      "transactions": [
+        { "title": "Snacks", "amount": 700, "category": "Food", "date": "2025-03-06" },
+        { "title": "Petrol", "amount": 2000, "category": "Travel", "date": "2025-03-11" },
+        { "title": "Online Course", "amount": 4500, "category": "Other", "date": "2025-03-20" }
+      ]
+    },
+    "4": {
+      "transactions": [
+        { "title": "Groceries", "amount": 3000, "category": "Food", "date": "2025-04-04" },
+        { "title": "Train Ticket", "amount": 1500, "category": "Travel", "date": "2025-04-10" },
+        { "title": "Watch", "amount": 3500, "category": "Shopping", "date": "2025-04-25" }
+      ]
+    },
+    "5": { "transactions": [] },
+    "6": { "transactions": [] },
+    "7": { "transactions": [] },
+    "8": { "transactions": [] },
+    "9": { "transactions": [] },
+    "10": { "transactions": [] },
+    "11": { "transactions": [] },
+    "12": { "transactions": [] }
+  }
+}
